@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    color: darkorange;
+    font-size: 60px;
+    text-align: center;
+    font-style: italic ;
+}
+h2{
+    text-align: center;
+    font-size: 40px;
+    color: white
+    
+}
+body{
+    background-color: black;
+}
+.cuadrado{
+    width: 400px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    transition: all .5s ease-in-out;
+}
+.uno{
+background-color: rgb(230, 123, 36);
+border-radius: 5%;
+box-shadow: 5% darkorange;
+}
+.milanesa{
+    width: 50%;
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+    
+}
+.parrafo{
+    color: antiquewhite;
+    font-size: 20px;
+    height: 40%;
+    width: 80%;
+}
+
+.conteiner_image_precio{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 40%;
+}
+
+.precio{
+     width: max-content;
+}
+.dos{
+    background-color: rgb(230, 123, 36);
+    border-radius: 5%;
+    box-shadow: 5% darkorange; 
+    display: flex;
+
+    
+}
+.postre{
+    width: 50%;
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+
+.principal{
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+.precio2{
+width: max-content;
+}
+.conteiner_image_precio2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 40%;
+}
+.meradopago{
+    width: 30%;
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.tarjeta{
+    width: 30%;
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.efectivo{
+    width: 30%;
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.tres{
+    background-color: rgb(230, 123, 36);
+    border-radius: 5%;
+    box-shadow: 5% darkorange; 
+    display: flex;
+}
+.mdp{
+    width: max-content;
+}
+.conteiner_image_text1{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 20%;
+}
+.conteiner_image_text2{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 20%;
+}
+.conteiner_image_text3{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 20%;
+}
+.mp{
+    color: antiquewhite;
+    font-size: 20px;
+    height: 40%;
+    width: 80%;
+}
+.tarjet{
+    color: antiquewhite;
+    font-size: 20px;
+    height: 40%;
+    width: 80%;
+}
+.efec{
+    color: antiquewhite;
+    font-size: 20px;
+    height: 40%;
+    width: 80%;
+}
+.comida{
+   width: 200px;
+    height: 100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(230, 123, 36);
+    border-radius: 5%;
+    box-shadow: 4px 4px 10px darkorange; 
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+.cuadrado:hover{
+    transform: scale(1.05);
+}
+.frutillas{
+     width: 50%;
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.tiramisu{
+     width: 50%;
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.copahelada{
+     width: 50%;
+   
+    box-shadow:  3px 3px 5px orangered;
+    margin-left: 10%;
+    border-radius: 50%;
+}
+.postress{
+        width: 200px;
+    height: 100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(230, 123, 36);
+    border-radius: 5%;
+    box-shadow: 4px 4px 10px darkorange; 
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    
+}
+.postress:hover{
+transform: scale(1.05);
+}
+.comida:hover{
+    transform: scale(1.05);
+}
+nav {
+  text-align: center;
+  background-color: #da6200;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: orange;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* 100% del alto visible */
+}
+
+main {
+  flex: 1; /* empuja el footer hacia abajo */
+}
+
+footer {
+  width: 100%;
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+}
